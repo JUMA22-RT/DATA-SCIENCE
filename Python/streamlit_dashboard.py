@@ -150,7 +150,7 @@ st.markdown("""
 @st.cache_data
 def load_data():
     """Load and prepare the dataset"""
-    df = pd.read_csv(r"C:\Users\mauri\OneDrive\Desktop\Projects\Python Project\ai_student_impact_dataset (1).csv")
+    df = pd.read_csv("ai_student_impact_dataset.csv")
     
     # Create derived features
     df['GPA_Improvement'] = df['Post_Semester_GPA'] - df['Pre_Semester_GPA']
