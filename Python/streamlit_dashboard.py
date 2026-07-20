@@ -4,6 +4,7 @@ Comprehensive Streamlit app with Machine Learning models and interactive analyti
 """
 
 import streamlit as st
+import os
 import pandas as pd
 import numpy as np
 import statsmodels.api as sm
@@ -150,7 +151,9 @@ st.markdown("""
 @st.cache_data
 def load_data():
     """Load and prepare the dataset"""
-    df = pd.read_csv("ai_student_impact_dataset.csv")
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    csv_path = os.path.join(script_dir, "ai_student_impact_dataset.csv")
+    df = pd.read_csv(csv_path)
     
     # Create derived features
     df['GPA_Improvement'] = df['Post_Semester_GPA'] - df['Pre_Semester_GPA']
