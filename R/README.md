@@ -1,46 +1,47 @@
-# Hi, I'm Maurice Juma 👋
+# 🌍 Data Science Repository
 
-🎯 **Statistician | Data Analyst | Data Science |Monitoring & Evaluation Professional**  
-📊 Specializing in **dashboard design, executive reporting, and stakeholder engagement**  
-🌍 Passionate about **healthcare & education analytics**  
-
----
-
-## 🚀 About Me
-- 🎓 BSc Statistics (Upper Second Class Honours), JKUAT  
-- 📜 Certified in MEAL (Humanitarian Leadership Academy, 2026)  
-- 💡 Experienced in humanitarian & government projects (3+ years)  
-- 🔎 Focused on **data-driven programme management & impact assessment**  
+Welcome to the **Data Science Repository** — a central hub for projects in Python and R.  
+This repo demonstrates best practices in analytics, visualization, and reproducible workflows. It is designed to serve as both a **portfolio showcase** and a **learning resource** for aspiring data scientists, analysts, and researchers.
 
 ---
 
-## 🛠️ Tech Stack
-- **Languages:** Python, R, SQL, SPSS, Excel  
-- **Visualization & Dashboards:** Power BI, R Shiny, ggplot2, Databricks  
-- **Workflow Optimization:** RMarkdown, LaTeX, YAML  
+## 📂 Repository Structure
+- **main** → Documentation and overview
+- **python** → Python-based data science workflows, dashboards, and ML scripts
+- **r** → R-based analytics, dashboards, and statistical models
+
+Each branch is self-contained, with datasets, scripts, dashboards, and reports relevant to its focus area.
 
 ---
 
-## 📌 Featured Projects
-- [Healthcare Dashboard (Power BI)](link-to-repo)  
-  *Executive-ready visuals for patient outcomes and resource allocation.*  
-
-- [Education Analytics (R Shiny)](link-to-repo)  
-  *Interactive dashboards tracking student performance and program impact.*  
-
-- [Automated ETL Pipeline (Python & SQL)](link-to-repo)  
-  *Reduced reporting time by 40% through workflow automation.*  
-
-- [Monitoring & Evaluation Metrics (SQL)](link-to-repo)  
-  *Unified reporting framework for humanitarian projects.*  
+## 🌟 Features
+- **Mental Health Risk Analysis (R)** → Shiny dashboards and statistical models analyzing mental health datasets
+- **Smartphone Usage & Addiction Analytics (R)** → Behavioral insights from survey and usage data
+- **AI Student Impact Dashboard (Python)** → Streamlit dashboard visualizing student performance and impact metrics
+- **Credit Risk Case Studies (Python)** → Quarterly datasets and predictive modeling for credit scoring
+- **Customer & NPS Analytics (Python)** → Customer satisfaction and Net Promoter Score analysis
+- **Deployment-ready dashboards** → Streamlit (Python) and Shiny (R) apps hosted online
 
 ---
 
-## 📈 Current Focus
-- Designing **modular, interactive dashboards** for healthcare & education impact analysis  
-- Automating **data workflows** for reporting integrity  
-- Enhancing **visual storytelling** with bold titles, color palettes, and executive clarity  
+## 🔗 Live Dashboards
+- 📊 [Python Dashboards](https://your-python-dashboard-link.com)
+- 📈 [R Dashboards](https://your-r-dashboard-link.com)
 
+---
+
+## Prerequisites
+Before running any project, ensure you have the following installed:
+
+- **System Requirements**
+  - Git for version control
+  - Python 3.9+ with pip
+  - R 4.0+ with RStudio (recommended)
+  - Node.js (optional for automation scripts)
+
+- **Accounts**
+  - Streamlit (for Python dashboard deployment)
+  - Shinyapps.io (for R dashboard deployment)
 ---
 
 ## 🌐 Connect With Me
